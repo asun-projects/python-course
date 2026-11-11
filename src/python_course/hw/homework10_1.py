@@ -7,6 +7,5 @@ while True:
     tor=tor+1
     if number%tor==0: 
         print(tor)
-    else: continue
     if tor>number: break
 
